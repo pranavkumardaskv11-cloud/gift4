@@ -1,0 +1,503 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Madam Ji ❤️🎄</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    color: white;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #063d2e,
+        #102c25,
+        #6b102b
+    );
+    overflow-x: hidden;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+h1 {
+    font-size: clamp(42px, 8vw, 68px);
+    color: #ffdf91;
+    text-shadow: 0 0 20px #ff8ab0;
+}
+
+.subtitle {
+    font-size: 21px;
+    line-height: 1.8;
+}
+
+button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #e82e5b;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 10px;
+    transition: .3s;
+}
+
+button:hover {
+    background: #ff7594;
+    transform: scale(1.05);
+}
+
+.card {
+    background: #fff5e8;
+    color: #5c2637;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 0 30px #0005;
+}
+
+.card h2 {
+    color: #b51f49;
+}
+
+.letter p {
+    font-size: 18px;
+    line-height: 1.9;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.gifts {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(150px, 1fr)
+    );
+    gap: 15px;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.gift {
+    background: #fff0d8;
+    color: #8d2040;
+    padding: 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.gift:hover {
+    transform: translateY(-5px);
+}
+
+.gift span {
+    font-size: 42px;
+}
+
+.gift p {
+    display: none;
+    line-height: 1.6;
+}
+
+footer {
+    padding: 40px;
+    color: #ffdf91;
+}
+
+.snow {
+    position: fixed;
+    top: -20px;
+    color: white;
+    animation: snowfall linear infinite;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+.musicbox {
+    background: #fff5e8;
+    color: #78213b;
+    padding: 18px;
+    border-radius: 18px;
+    max-width: 440px;
+    width: 90%;
+    margin: 12px auto;
+}
+
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+@media(max-width:600px) {
+    .card {
+        margin: 15px;
+        padding: 22px;
+    }
+
+    .letter p {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC PLAYER -->
+
+<section class="hero">
+
+    <div style="letter-spacing:5px;color:#ffdf91">
+        A LITTLE SURPRISE MADE WITH CARE
+    </div>
+
+    <h1>Madam Ji ❤️</h1>
+
+    <div class="subtitle">
+        A little page to make you smile. 💖<br>
+        Thank you for bringing your own special charm
+        into this world. ✨
+    </div>
+
+    <div style="font-size:50px;margin:22px">
+        🎁 ❤️ ❄️ 🌹 ✨
+    </div>
+
+    <button onclick="openLetter()">
+        Open Your Special Letter 💌
+    </button>
+
+    <button onclick="playSong()">
+        ▶ Play Our Song 🎵
+    </button>
+
+    <div class="musicbox">
+
+        <strong>🎵 Chaar Kadam</strong>
+
+        <audio id="mySong" controls loop preload="metadata">
+
+            <source
+                src="Chaar_Kadam.mp3"
+                type="audio/mpeg"
+            >
+
+            Your browser does not support audio.
+
+        </audio>
+
+        <small id="musicStatus">
+            If music doesn't start automatically,
+            press play above.
+        </small>
+
+    </div>
+
+</section>
+
+<!-- SPECIAL LETTER -->
+
+<main>
+
+<div class="card" id="letter">
+
+    <h2>💌 A Little Note For Madam Ji 💌</h2>
+
+    <div class="letter">
+
+        <p>
+        Dear Madam Ji, this little website is made
+        especially for you. It may be a small surprise,
+        but it carries warm wishes, kind thoughts,
+        and a whole lot of appreciation.
+        Sometimes a simple page, a few heartfelt words,
+        and a favourite song can say what an ordinary
+        message cannot. So here it is: a tiny corner
+        of the internet made to bring a smile to your face. ❤️
+        </p>
+
+        <p>
+        Some people make the world feel a little brighter
+        simply by being themselves. Their presence adds
+        colour to an ordinary day, their words can lift
+        a mood, and their smile can turn a small moment
+        into a lovely memory. Madam Ji, I hope you know
+        that your presence can make a difference in ways
+        you may not even notice.
+        </p>
+
+        <p>
+        Thank you for the conversations, the laughter,
+        the little moments, and the kindness you share.
+        The best memories are not always grand or planned.
+        Sometimes they are made from a simple hello,
+        a funny thought, a thoughtful message, or a moment
+        when someone makes us feel seen and appreciated.
+        Those little things are worth keeping close.
+        </p>
+
+        <p>
+        If I could give you a special gift, it would be
+        a day filled with everything that makes you happy:
+        your favourite music, delicious treats, peaceful
+        moments, genuine laughter, and people who bring
+        out the best in you. I would add a sky full of stars,
+        a garden full of flowers, and a little extra magic
+        just because you deserve a beautiful day.
+        </p>
+
+        <p>
+        May life bring you countless reasons to smile.
+        May your hard work lead to success, your dreams
+        find a way to become real, and your difficult days
+        be followed by brighter ones. May you always have
+        the courage to try new things, the confidence
+        to be yourself, and the peace of knowing
+        that you are valued.
+        </p>
+
+        <p>
+        Never forget how special your own personality is.
+        You do not need to be perfect to be wonderful.
+        Keep being your cheerful, thoughtful, unique self.
+        Keep laughing loudly, dreaming boldly, and finding
+        happiness in the little things.
+        The world needs more genuine smiles and more people
+        who make ordinary moments feel special.
+        </p>
+
+        <p>
+        Think of the little gifts on this page as symbols:
+        the rose is for kindness, the chocolate is for
+        sweetness, the teddy bear is for comfort,
+        the stars are for your dreams, and the heart
+        is for all the good wishes being sent your way.
+        They may be virtual gifts, but the wishes behind
+        them are sincere.
+        </p>
+
+        <p>
+        Whenever you listen to the song, I hope it brings
+        a pleasant feeling and reminds you to pause for
+        a moment, breathe, and enjoy the beauty around you.
+        Life moves quickly, so make room for music,
+        laughter, good memories, and the things that
+        make your heart happy.
+        </p>
+
+        <p>
+        So, Madam Ji, this is my little surprise for you.
+        I hope it makes you smile, even if just for a moment.
+        May your days be full of warmth, your heart be light,
+        and your future be filled with wonderful opportunities.
+        Keep shining in your own special way. 🌹✨
+        </p>
+
+        <p>
+        With lots of good wishes, smiles,
+        and a virtual bouquet just for you. ❤️🎁
+        </p>
+
+    </div>
+
+    <h2>
+        Sending You Warm Wishes & Smiles 🤗💖
+    </h2>
+
+</div>
+
+<!-- SURPRISE GIFTS -->
+
+<h2>🎁 Little Surprise Gifts For Madam Ji 🎁</h2>
+
+<div class="gifts">
+
+    <div class="gift" onclick="reveal(this)">
+        <span>🌹</span>
+        <h3>A Rose</h3>
+        <p>
+            A flower to remind you how much
+            kindness and beauty matter. 🌹
+        </p>
+    </div>
+
+    <div class="gift" onclick="reveal(this)">
+        <span>🍫</span>
+        <h3>Sweet Treat</h3>
+        <p>
+            May your days be as sweet
+            as your favourite chocolate. 🍫
+        </p>
+    </div>
+
+    <div class="gift" onclick="reveal(this)">
+        <span>🧸</span>
+        <h3>A Teddy Hug</h3>
+        <p>
+            A soft virtual hug for a little
+            extra comfort today. 🤗
+        </p>
+    </div>
+
+    <div class="gift" onclick="reveal(this)">
+        <span>⭐</span>
+        <h3>Magic Stars</h3>
+        <p>
+            May your wishes find their way
+            to becoming reality. ✨
+        </p>
+    </div>
+
+    <div class="gift" onclick="reveal(this)">
+        <span>🎀</span>
+        <h3>A Pretty Gift</h3>
+        <p>
+            A little reminder that you
+            deserve lovely surprises. 🎁
+        </p>
+    </div>
+
+    <div class="gift" onclick="reveal(this)">
+        <span>💌</span>
+        <h3>A Note</h3>
+        <p>
+            Keep smiling, keep shining,
+            and keep being wonderfully you. ❤️
+        </p>
+    </div>
+
+</div>
+
+</main>
+
+<footer>
+
+    <h2>For Madam Ji ❤️</h2>
+
+    <p>
+        Made with warm wishes, music,
+        and a little bit of magic. ✨
+    </p>
+
+</footer>
+
+<script>
+
+// OPEN LETTER
+
+function openLetter() {
+
+    document.getElementById("letter")
+    .scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+// PLAY SONG
+
+function playSong() {
+
+    const song = document.getElementById("mySong");
+
+    song.play().then(() => {
+
+        document.getElementById("musicStatus")
+        .textContent = "❤️ Chaar Kadam is playing...";
+
+    }).catch(() => {
+
+        document.getElementById("musicStatus")
+        .textContent =
+        "Please check that Chaar_Kadam.mp3 is beside index.html.";
+
+    });
+
+}
+
+// GIFT SURPRISE
+
+function reveal(card) {
+
+    const note = card.querySelector("p");
+
+    note.style.display =
+    note.style.display === "block"
+    ? "none"
+    : "block";
+
+}
+
+// SNOWFALL ANIMATION
+
+for (let i = 0; i < 60; i++) {
+
+    const flake = document.createElement("div");
+
+    flake.className = "snow";
+
+    flake.textContent =
+    Math.random() > 0.5 ? "❄" : "✦";
+
+    flake.style.left =
+    Math.random() * 100 + "vw";
+
+    flake.style.fontSize =
+    (10 + Math.random() * 16) + "px";
+
+    flake.style.animationDuration =
+    (7 + Math.random() * 12) + "s";
+
+    flake.style.animationDelay =
+    (-Math.random() * 15) + "s";
+
+    document.body.appendChild(flake);
+
+}
+
+// AUTOPLAY ATTEMPT
+
+window.addEventListener("load", () => {
+
+    const song = document.getElementById("mySong");
+
+    song.play().catch(() => {
+
+        console.log(
+            "Click the Play button to start music."
+        );
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
+```
